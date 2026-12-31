@@ -4,7 +4,7 @@
 
 ![The Bennetts, a made-up family, on the page the skill makes. Lines show which parent links are proven, likely or family story.](docs/tree.png)
 
-*The Bennetts are invented, and so are their records. This is the real page the skill made for them: [open the example files](examples/bennett).*
+*The Bennetts are invented, and so are their records. Their portraits were made with AI. This is the real page the skill made for them: [open the example files](examples/bennett).*
 
 You end up with two files that are yours:
 
