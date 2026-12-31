@@ -1,0 +1,7 @@
+interface:
+  display_name: "Family Tree"
+  short_description: "Build a true family tree from what you know"
+  brand_color: "#1D6B57"
+  default_prompt: "Help me start my family tree. Ask me what you need to know."
+policy:
+  allow_implicit_invocation: true

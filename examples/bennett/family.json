@@ -1,0 +1,634 @@
+{
+ "title": "The Bennett family",
+ "start": "olivia",
+ "updated": "2026-12-30",
+ "people": [
+  {
+   "id": "olivia",
+   "name": "Olivia Bennett",
+   "sex": "F",
+   "born": {
+    "date": "3 Mar 2004",
+    "place": "Hartford, Connecticut"
+   },
+   "living": true,
+   "photo": "photos/olivia.jpg"
+  },
+  {
+   "id": "ethan",
+   "name": "Ethan Bennett",
+   "sex": "M",
+   "born": {
+    "date": "29 Aug 2007",
+    "place": "Hartford, Connecticut"
+   },
+   "living": true,
+   "photo": "photos/ethan.jpg"
+  },
+  {
+   "id": "michael",
+   "name": "Michael Bennett",
+   "sex": "M",
+   "born": {
+    "date": "15 Jan 1974",
+    "place": "Providence, Rhode Island"
+   },
+   "living": true,
+   "photo": "photos/michael.jpg"
+  },
+  {
+   "id": "sarah",
+   "name": "Sarah Klein",
+   "sex": "F",
+   "born": {
+    "date": "2 Oct 1976",
+    "place": "Hartford, Connecticut"
+   },
+   "living": true,
+   "photo": "photos/sarah.jpg",
+   "other_names": [
+    {
+     "name": "Sarah Bennett",
+     "kind": "married"
+    }
+   ]
+  },
+  {
+   "id": "jennifer",
+   "name": "Jennifer Bennett",
+   "sex": "F",
+   "born": {
+    "date": "8 Apr 1977",
+    "place": "Providence, Rhode Island"
+   },
+   "living": true,
+   "photo": "photos/jennifer.jpg"
+  },
+  {
+   "id": "robert",
+   "name": "Robert Bennett",
+   "sex": "M",
+   "born": {
+    "date": "3 May 1948",
+    "place": "Cambridge, Massachusetts",
+    "label": "proven",
+    "sources": [
+     "s5"
+    ]
+   },
+   "died": {
+    "date": "22 Aug 2019",
+    "place": "Providence, Rhode Island",
+    "label": "proven",
+    "sources": [
+     "s6"
+    ]
+   },
+   "photo": "photos/robert.jpg",
+   "story": "Taught high school history for thirty-one years and coached rowing on the side. Started this tree with a shoebox of his mother's photographs."
+  },
+  {
+   "id": "linda",
+   "name": "Linda Moreau",
+   "sex": "F",
+   "born": {
+    "date": "18 Feb 1950",
+    "place": "Montreal, Quebec"
+   },
+   "living": true,
+   "photo": "photos/linda.jpg",
+   "other_names": [
+    {
+     "name": "Linda Bennett",
+     "kind": "married"
+    }
+   ]
+  },
+  {
+   "id": "susan",
+   "name": "Susan Bennett",
+   "sex": "F",
+   "born": {
+    "date": "9 Nov 1951",
+    "place": "Cambridge, Massachusetts"
+   },
+   "living": true,
+   "photo": "photos/susan.jpg"
+  },
+  {
+   "id": "thomas",
+   "name": "Thomas Bennett",
+   "sex": "M",
+   "born": {
+    "date": "1 Jun 1955",
+    "place": "Cambridge, Massachusetts"
+   },
+   "living": true,
+   "photo": "photos/thomas.jpg"
+  },
+  {
+   "id": "arthur",
+   "name": "Arthur Bennett",
+   "sex": "M",
+   "born": {
+    "date": "12 Mar 1921",
+    "place": "Boston, Massachusetts",
+    "label": "proven",
+    "sources": [
+     "s4",
+     "s1"
+    ],
+    "note": "The day is on his death certificate. His age in 1930 agrees."
+   },
+   "died": {
+    "date": "3 Feb 1998",
+    "place": "Cambridge, Massachusetts",
+    "label": "proven",
+    "sources": [
+     "s4"
+    ]
+   },
+   "photo": "photos/arthur.jpg",
+   "events": [
+    {
+     "type": "military",
+     "title": "Navy radio operator",
+     "date": "1942-1945",
+     "label": "likely",
+     "sources": [
+      "s9"
+     ],
+     "note": "The discharge paper is a photocopy with the service number cut off."
+    },
+    {
+     "type": "census",
+     "date": "Apr 1930",
+     "place": "Dorchester, Boston",
+     "label": "proven",
+     "sources": [
+      "s1"
+     ],
+     "note": "Listed as a son, aged 9."
+    }
+   ],
+   "story": "Repaired radios in a shop on Massachusetts Avenue, and met Peggy when she brought one in that only hummed."
+  },
+  {
+   "id": "peggy",
+   "name": "Margaret Hale",
+   "sex": "F",
+   "born": {
+    "date": "30 Jul 1924",
+    "place": "Portland, Maine",
+    "label": "proven",
+    "sources": [
+     "s12"
+    ]
+   },
+   "died": {
+    "date": "17 May 2010",
+    "place": "Cambridge, Massachusetts",
+    "label": "proven",
+    "sources": [
+     "s12"
+    ]
+   },
+   "photo": "photos/peggy.jpg",
+   "other_names": [
+    {
+     "name": "Peggy",
+     "kind": "nickname"
+    },
+    {
+     "name": "Margaret Bennett",
+     "kind": "married"
+    }
+   ]
+  },
+  {
+   "id": "william",
+   "name": "William Bennett",
+   "sex": "M",
+   "born": {
+    "date": "about 1890",
+    "place": "Cork, Ireland",
+    "label": "likely",
+    "sources": [
+     "s1",
+     "s3"
+    ],
+    "note": "His age in 1930 and on the passenger list both point to 1890. No baptism found yet."
+   },
+   "died": {
+    "date": "19 Nov 1962",
+    "place": "Boston, Massachusetts",
+    "label": "proven",
+    "sources": [
+     "s7"
+    ]
+   },
+   "photo": "photos/william.jpg",
+   "events": [
+    {
+     "type": "immigration",
+     "date": "9 May 1911",
+     "place": "Boston, Massachusetts",
+     "label": "proven",
+     "sources": [
+      "s3"
+     ],
+     "note": "Travelling alone, 21, labourer, last lived in Cork."
+    },
+    {
+     "type": "work",
+     "title": "Tram motorman",
+     "date": "Apr 1930",
+     "label": "proven",
+     "sources": [
+      "s1"
+     ]
+    }
+   ],
+   "story": "Told his grandchildren he left Cork with two shirts and a melodeon. The melodeon is still in the family."
+  },
+  {
+   "id": "eleanor",
+   "name": "Eleanor Shaw",
+   "sex": "F",
+   "born": {
+    "date": "14 Aug 1894",
+    "place": "Boston, Massachusetts",
+    "label": "likely",
+    "sources": [
+     "s1"
+    ],
+    "note": "From her age in the census; the family gives the day."
+   },
+   "died": {
+    "date": "6 Mar 1975",
+    "place": "Boston, Massachusetts",
+    "label": "proven",
+    "sources": [
+     "s7"
+    ]
+   },
+   "photo": "photos/eleanor.jpg",
+   "other_names": [
+    {
+     "name": "Eleanor Bennett",
+     "kind": "married"
+    }
+   ]
+  },
+  {
+   "id": "harold",
+   "name": "Harold Hale",
+   "sex": "M",
+   "born": {
+    "date": "27 Jan 1896",
+    "place": "Portland, Maine",
+    "label": "likely",
+    "sources": [
+     "s2"
+    ],
+    "note": "The year is from his age in 1930; the family gives the day."
+   },
+   "died": {
+    "date": "30 Jun 1970",
+    "place": "Portland, Maine",
+    "label": "proven",
+    "sources": [
+     "s8"
+    ]
+   },
+   "photo": "photos/harold.jpg"
+  },
+  {
+   "id": "rose",
+   "name": "Rose Callahan",
+   "sex": "F",
+   "born": {
+    "date": "1899",
+    "place": "Galway, Ireland",
+    "note": "Her daughter always said Galway. The census only says Ireland."
+   },
+   "died": {
+    "date": "2 Sep 1988",
+    "place": "Portland, Maine",
+    "label": "proven",
+    "sources": [
+     "s8"
+    ]
+   },
+   "photo": "photos/rose.jpg",
+   "other_names": [
+    {
+     "name": "Rose Hale",
+     "kind": "married"
+    }
+   ],
+   "events": [
+    {
+     "type": "immigration",
+     "date": "about 1912",
+     "note": "Said to have come with an aunt. The ship is not known."
+    }
+   ]
+  },
+  {
+   "id": "patrick",
+   "name": "Patrick Callahan",
+   "sex": "M",
+   "living": false,
+   "notes": "Known only from a letter Rose wrote in 1951."
+  },
+  {
+   "id": "bridget",
+   "name": "Bridget, surname unknown",
+   "given": "Bridget",
+   "surname": "",
+   "sex": "F",
+   "living": false
+  }
+ ],
+ "families": [
+  {
+   "id": "f1",
+   "parents": [
+    "michael",
+    "sarah"
+   ],
+   "married": {
+    "date": "15 Jun 2002",
+    "place": "Hartford, Connecticut"
+   },
+   "children": [
+    "olivia",
+    "ethan"
+   ]
+  },
+  {
+   "id": "f2",
+   "parents": [
+    "robert",
+    "linda"
+   ],
+   "married": {
+    "date": "10 Jun 1972",
+    "place": "Providence, Rhode Island"
+   },
+   "children": [
+    {
+     "id": "michael",
+     "label": "proven",
+     "sources": [
+      "s10"
+     ],
+     "why": "His birth certificate names both parents."
+    },
+    {
+     "id": "jennifer",
+     "label": "proven",
+     "sources": [
+      "s10"
+     ],
+     "why": "Her birth certificate names both parents."
+    }
+   ]
+  },
+  {
+   "id": "f3",
+   "parents": [
+    "arthur",
+    "peggy"
+   ],
+   "married": {
+    "date": "14 Sep 1946",
+    "place": "Boston, Massachusetts",
+    "label": "proven",
+    "sources": [
+     "s4"
+    ]
+   },
+   "children": [
+    {
+     "id": "robert",
+     "label": "proven",
+     "sources": [
+      "s5"
+     ],
+     "why": "His birth certificate names both parents."
+    },
+    {
+     "id": "susan"
+    },
+    {
+     "id": "thomas"
+    }
+   ]
+  },
+  {
+   "id": "f4",
+   "parents": [
+    "william",
+    "eleanor"
+   ],
+   "married": {
+    "date": "21 Jun 1919",
+    "place": "Boston, Massachusetts",
+    "label": "proven",
+    "sources": [
+     "s13"
+    ]
+   },
+   "children": [
+    {
+     "id": "arthur",
+     "label": "proven",
+     "sources": [
+      "s1"
+     ],
+     "why": "Listed as their son in 1930, with the right age and street."
+    }
+   ]
+  },
+  {
+   "id": "f5",
+   "parents": [
+    "harold",
+    "rose"
+   ],
+   "married": {
+    "date": "7 Oct 1922",
+    "place": "Portland, Maine",
+    "label": "likely",
+    "sources": [
+     "s2"
+    ],
+    "note": "The day is from the family Bible. The 1930 census gives the age each was first married, and the year fits."
+   },
+   "children": [
+    {
+     "id": "peggy",
+     "label": "proven",
+     "sources": [
+      "s12",
+      "s2"
+     ],
+     "why": "Her birth certificate names both parents, and she is with them in 1930."
+    }
+   ]
+  },
+  {
+   "id": "f6",
+   "parents": [
+    "patrick",
+    "bridget"
+   ],
+   "children": [
+    {
+     "id": "rose",
+     "label": "likely",
+     "sources": [
+      "s11"
+     ],
+     "why": "Rose names them as her parents in her own letter of 1951. No record from Ireland has been found yet."
+    }
+   ],
+   "label": "likely",
+   "sources": [
+    "s11"
+   ],
+   "why": "Named together in Rose's letter."
+  }
+ ],
+ "sources": [
+  {
+   "id": "s1",
+   "title": "1930 census page, Dorchester, Boston (made-up example)",
+   "kind": "record",
+   "where": "Example archive",
+   "says": "William Bennett, head, 40, born Ireland, motorman; Eleanor, wife, 35; Arthur, son, 9",
+   "read_on": "2026-12-30"
+  },
+  {
+   "id": "s2",
+   "title": "1930 census page, Portland, Maine (made-up example)",
+   "kind": "record",
+   "where": "Example archive",
+   "says": "Harold Hale, head, 34; Rose, wife, 30, born Ireland; Margaret, daughter, 5",
+   "read_on": "2026-12-30"
+  },
+  {
+   "id": "s3",
+   "title": "Passenger list, port of Boston, May 1911 (made-up example)",
+   "kind": "record",
+   "where": "Example archive",
+   "says": "William Bennett, 21, labourer, last residence Cork",
+   "read_on": "2026-12-30"
+  },
+  {
+   "id": "s4",
+   "title": "Marriage and death certificates of Arthur Bennett (made-up example)",
+   "kind": "record",
+   "where": "Family papers",
+   "read_on": "2026-12-30"
+  },
+  {
+   "id": "s5",
+   "title": "Birth certificate of Robert Bennett (made-up example)",
+   "kind": "record",
+   "where": "Family papers",
+   "read_on": "2026-12-30"
+  },
+  {
+   "id": "s6",
+   "title": "Death certificate of Robert Bennett (made-up example)",
+   "kind": "record",
+   "where": "Family papers",
+   "read_on": "2026-12-30"
+  },
+  {
+   "id": "s7",
+   "title": "Cemetery register, Boston (made-up example)",
+   "kind": "record",
+   "where": "Example archive",
+   "read_on": "2026-12-30"
+  },
+  {
+   "id": "s8",
+   "title": "Hale family stones, photographed in Portland (made-up example)",
+   "kind": "record",
+   "where": "Family photographs",
+   "read_on": "2026-12-30"
+  },
+  {
+   "id": "s9",
+   "title": "Photocopy of a Navy discharge paper (made-up example)",
+   "kind": "index",
+   "where": "Family papers",
+   "read_on": "2026-12-30"
+  },
+  {
+   "id": "s10",
+   "title": "Birth certificates of Michael and Jennifer Bennett (made-up example)",
+   "kind": "record",
+   "where": "Family papers",
+   "read_on": "2026-12-30"
+  },
+  {
+   "id": "s12",
+   "title": "Birth and death certificates of Margaret Hale (made-up example)",
+   "kind": "record",
+   "where": "Family papers",
+   "read_on": "2026-12-30"
+  },
+  {
+   "id": "s13",
+   "title": "Church marriage register, Dorchester, 1919 (made-up example)",
+   "kind": "record",
+   "where": "Example archive",
+   "says": "William Bennett, 29, to Eleanor Shaw, 24",
+   "read_on": "2026-12-30"
+  },
+  {
+   "id": "s11",
+   "title": "Letter from Rose Hale, 1951 (made-up example)",
+   "kind": "family",
+   "where": "Family papers"
+  }
+ ],
+ "leads": [
+  {
+   "about": "william",
+   "claim": "A William Bennett was baptised in Cork in March 1890, son of Daniel and Honora.",
+   "why_not_yet": "Two other boys of that name were baptised in the city within three years. Nothing yet ties this one to Boston."
+  }
+ ],
+ "next": [
+  {
+   "about": "rose",
+   "do": "Look for Rose Callahan in the 1901 and 1911 Irish censuses, in Galway, aged about 2 and 12.",
+   "where": "National Archives of Ireland, free",
+   "why": "It would show whether Patrick and Bridget were her parents."
+  },
+  {
+   "about": "william",
+   "do": "Ask whether anyone has William's citizenship paper.",
+   "why": "It should give his birthday and the townland he came from."
+  },
+  {
+   "about": "linda",
+   "do": "Ask Linda for her parents' names and where they married.",
+   "why": "The Moreau side has not been started."
+  }
+ ],
+ "searched": [
+  {
+   "on": "2026-12-30",
+   "for": "Rose Callahan's arrival, 1910 to 1914",
+   "where": "Boston passenger lists",
+   "result": "nothing that fits; two others of that name were ruled out by age"
+  }
+ ]
+}

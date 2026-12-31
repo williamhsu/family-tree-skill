@@ -1,0 +1,14 @@
+{
+  "name": "family-tree-skill",
+  "description": "A free family history skill for Claude and Codex, made by Family Trees.",
+  "owner": { "name": "Family Trees", "url": "https://familytreesapp.com" },
+  "plugins": [
+    {
+      "name": "family-tree-skill",
+      "source": "./",
+      "description": "Build a family tree from what you already know, with every fact marked proven, likely or family story.",
+      "category": "productivity",
+      "license": "MIT"
+    }
+  ]
+}

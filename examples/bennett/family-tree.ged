@@ -1,0 +1,433 @@
+0 HEAD
+1 SOUR FAMILY_TREE_SKILL
+2 VERS 1.0.0
+2 NAME Family Tree Skill
+1 DATE 30 DEC 2026
+1 SUBM @U1@
+1 GEDC
+2 VERS 5.5.1
+2 FORM LINEAGE-LINKED
+1 CHAR UTF-8
+1 NOTE The Bennett family
+0 @U1@ SUBM
+1 NAME The family
+0 @I1@ INDI
+1 NAME Olivia /Bennett/
+2 GIVN Olivia
+2 SURN Bennett
+1 SEX F
+1 BIRT
+2 DATE 3 MAR 2004
+2 PLAC Hartford, Connecticut
+2 NOTE How sure: family story.
+1 FAMC @F1@
+2 PEDI birth
+2 NOTE How sure: family story.
+0 @I2@ INDI
+1 NAME Ethan /Bennett/
+2 GIVN Ethan
+2 SURN Bennett
+1 SEX M
+1 BIRT
+2 DATE 29 AUG 2007
+2 PLAC Hartford, Connecticut
+2 NOTE How sure: family story.
+1 FAMC @F1@
+2 PEDI birth
+2 NOTE How sure: family story.
+0 @I3@ INDI
+1 NAME Michael /Bennett/
+2 GIVN Michael
+2 SURN Bennett
+1 SEX M
+1 BIRT
+2 DATE 15 JAN 1974
+2 PLAC Providence, Rhode Island
+2 NOTE How sure: family story.
+1 FAMC @F2@
+2 PEDI birth
+2 STAT proven
+2 NOTE How sure: proven. His birth certificate names both parents. Shown by: Birth certificates of Michael and Jennifer Bennett (made-up example).
+1 FAMS @F1@
+0 @I4@ INDI
+1 NAME Sarah /Klein/
+2 GIVN Sarah
+2 SURN Klein
+1 NAME Sarah /Bennett/
+2 GIVN Sarah
+2 SURN Bennett
+2 TYPE married
+1 SEX F
+1 BIRT
+2 DATE 2 OCT 1976
+2 PLAC Hartford, Connecticut
+2 NOTE How sure: family story.
+1 FAMS @F1@
+0 @I5@ INDI
+1 NAME Jennifer /Bennett/
+2 GIVN Jennifer
+2 SURN Bennett
+1 SEX F
+1 BIRT
+2 DATE 8 APR 1977
+2 PLAC Providence, Rhode Island
+2 NOTE How sure: family story.
+1 FAMC @F2@
+2 PEDI birth
+2 STAT proven
+2 NOTE How sure: proven. Her birth certificate names both parents. Shown by: Birth certificates of Michael and Jennifer Bennett (made-up example).
+0 @I6@ INDI
+1 NAME Robert /Bennett/
+2 GIVN Robert
+2 SURN Bennett
+1 SEX M
+1 BIRT
+2 DATE 3 MAY 1948
+2 PLAC Cambridge, Massachusetts
+2 NOTE How sure: proven.
+2 SOUR @S5@
+3 QUAY 3
+1 DEAT
+2 DATE 22 AUG 2019
+2 PLAC Providence, Rhode Island
+2 NOTE How sure: proven.
+2 SOUR @S6@
+3 QUAY 3
+1 FAMC @F3@
+2 PEDI birth
+2 STAT proven
+2 NOTE How sure: proven. His birth certificate names both parents. Shown by: Birth certificate of Robert Bennett (made-up example).
+1 FAMS @F2@
+1 NOTE Taught high school history for thirty-one years and coached rowing on the side. Started this tree with a shoebox of his mother's photographs.
+0 @I7@ INDI
+1 NAME Linda /Moreau/
+2 GIVN Linda
+2 SURN Moreau
+1 NAME Linda /Bennett/
+2 GIVN Linda
+2 SURN Bennett
+2 TYPE married
+1 SEX F
+1 BIRT
+2 DATE 18 FEB 1950
+2 PLAC Montreal, Quebec
+2 NOTE How sure: family story.
+1 FAMS @F2@
+1 NOTE Still to find: Ask Linda for her parents' names and where they married.
+0 @I8@ INDI
+1 NAME Susan /Bennett/
+2 GIVN Susan
+2 SURN Bennett
+1 SEX F
+1 BIRT
+2 DATE 9 NOV 1951
+2 PLAC Cambridge, Massachusetts
+2 NOTE How sure: family story.
+1 FAMC @F3@
+2 PEDI birth
+2 NOTE How sure: family story.
+0 @I9@ INDI
+1 NAME Thomas /Bennett/
+2 GIVN Thomas
+2 SURN Bennett
+1 SEX M
+1 BIRT
+2 DATE 1 JUN 1955
+2 PLAC Cambridge, Massachusetts
+2 NOTE How sure: family story.
+1 FAMC @F3@
+2 PEDI birth
+2 NOTE How sure: family story.
+0 @I10@ INDI
+1 NAME Arthur /Bennett/
+2 GIVN Arthur
+2 SURN Bennett
+1 SEX M
+1 BIRT
+2 DATE 12 MAR 1921
+2 PLAC Boston, Massachusetts
+2 NOTE How sure: proven. The day is on his death certificate. His age in 1930 agrees.
+2 SOUR @S4@
+3 QUAY 3
+2 SOUR @S1@
+3 QUAY 3
+1 DEAT
+2 DATE 3 FEB 1998
+2 PLAC Cambridge, Massachusetts
+2 NOTE How sure: proven.
+2 SOUR @S4@
+3 QUAY 3
+1 EVEN
+2 TYPE Navy radio operator
+2 DATE BET 1942 AND 1945
+2 NOTE How sure: likely. The discharge paper is a photocopy with the service number cut off.
+2 SOUR @S9@
+3 QUAY 2
+1 CENS
+2 DATE APR 1930
+2 PLAC Dorchester, Boston
+2 NOTE How sure: proven. Listed as a son, aged 9.
+2 SOUR @S1@
+3 QUAY 3
+1 FAMC @F4@
+2 PEDI birth
+2 STAT proven
+2 NOTE How sure: proven. Listed as their son in 1930, with the right age and street. Shown by: 1930 census page, Dorchester, Boston (made-up example).
+1 FAMS @F3@
+1 NOTE Repaired radios in a shop on Massachusetts Avenue, and met Peggy when she brought one in that only hummed.
+0 @I11@ INDI
+1 NAME Margaret /Hale/
+2 GIVN Margaret
+2 SURN Hale
+2 NICK Peggy
+1 NAME Margaret /Bennett/
+2 GIVN Margaret
+2 SURN Bennett
+2 TYPE married
+1 SEX F
+1 BIRT
+2 DATE 30 JUL 1924
+2 PLAC Portland, Maine
+2 NOTE How sure: proven.
+2 SOUR @S11@
+3 QUAY 3
+1 DEAT
+2 DATE 17 MAY 2010
+2 PLAC Cambridge, Massachusetts
+2 NOTE How sure: proven.
+2 SOUR @S11@
+3 QUAY 3
+1 FAMC @F5@
+2 PEDI birth
+2 STAT proven
+2 NOTE How sure: proven. Her birth certificate names both parents, and she is with them in 1930. Shown by: 1930 census page, Portland, Maine (made-up example); Birth and death certificates of Margaret Hale (made-up example).
+1 FAMS @F3@
+0 @I12@ INDI
+1 NAME William /Bennett/
+2 GIVN William
+2 SURN Bennett
+1 SEX M
+1 BIRT
+2 DATE ABT 1890
+2 PLAC Cork, Ireland
+2 NOTE How sure: likely. His age in 1930 and on the passenger list both point to 1890. No baptism found yet.
+2 SOUR @S1@
+3 QUAY 3
+2 SOUR @S3@
+3 QUAY 3
+1 DEAT
+2 DATE 19 NOV 1962
+2 PLAC Boston, Massachusetts
+2 NOTE How sure: proven.
+2 SOUR @S7@
+3 QUAY 3
+1 IMMI
+2 DATE 9 MAY 1911
+2 PLAC Boston, Massachusetts
+2 NOTE How sure: proven. Travelling alone, 21, labourer, last lived in Cork.
+2 SOUR @S3@
+3 QUAY 3
+1 OCCU Tram motorman
+2 DATE APR 1930
+2 NOTE How sure: proven.
+2 SOUR @S1@
+3 QUAY 3
+1 FAMS @F4@
+1 NOTE Told his grandchildren he left Cork with two shirts and a melodeon. The melodeon is still in the family.
+1 NOTE Still to find: Ask whether anyone has William's citizenship paper.
+1 NOTE Not proven, so not in the tree: A William Bennett was baptised in Cork in March 1890, son of Daniel and Honora. Two other boys of that name were baptised in the city within three years. Nothing yet ties this one to Boston.
+0 @I13@ INDI
+1 NAME Eleanor /Shaw/
+2 GIVN Eleanor
+2 SURN Shaw
+1 NAME Eleanor /Bennett/
+2 GIVN Eleanor
+2 SURN Bennett
+2 TYPE married
+1 SEX F
+1 BIRT
+2 DATE 14 AUG 1894
+2 PLAC Boston, Massachusetts
+2 NOTE How sure: likely. From her age in the census; the family gives the day.
+2 SOUR @S1@
+3 QUAY 3
+1 DEAT
+2 DATE 6 MAR 1975
+2 PLAC Boston, Massachusetts
+2 NOTE How sure: proven.
+2 SOUR @S7@
+3 QUAY 3
+1 FAMS @F4@
+0 @I14@ INDI
+1 NAME Harold /Hale/
+2 GIVN Harold
+2 SURN Hale
+1 SEX M
+1 BIRT
+2 DATE 27 JAN 1896
+2 PLAC Portland, Maine
+2 NOTE How sure: likely. The year is from his age in 1930; the family gives the day.
+2 SOUR @S2@
+3 QUAY 3
+1 DEAT
+2 DATE 30 JUN 1970
+2 PLAC Portland, Maine
+2 NOTE How sure: proven.
+2 SOUR @S8@
+3 QUAY 3
+1 FAMS @F5@
+0 @I15@ INDI
+1 NAME Rose /Callahan/
+2 GIVN Rose
+2 SURN Callahan
+1 NAME Rose /Hale/
+2 GIVN Rose
+2 SURN Hale
+2 TYPE married
+1 SEX F
+1 BIRT
+2 DATE 1899
+2 PLAC Galway, Ireland
+2 NOTE How sure: family story. Her daughter always said Galway. The census only says Ireland.
+1 DEAT
+2 DATE 2 SEP 1988
+2 PLAC Portland, Maine
+2 NOTE How sure: proven.
+2 SOUR @S8@
+3 QUAY 3
+1 IMMI
+2 DATE ABT 1912
+2 NOTE How sure: family story. Said to have come with an aunt. The ship is not known.
+1 FAMC @F6@
+2 PEDI birth
+2 NOTE How sure: likely. Rose names them as her parents in her own letter of 1951. No record from Ireland has been found yet. Shown by: Letter from Rose Hale, 1951 (made-up example).
+1 FAMS @F5@
+1 NOTE Still to find: Look for Rose Callahan in the 1901 and 1911 Irish censuses, in Galway, aged about 2 and 12.
+0 @I16@ INDI
+1 NAME Patrick /Callahan/
+2 GIVN Patrick
+2 SURN Callahan
+1 SEX M
+1 DEAT Y
+1 FAMS @F6@
+1 NOTE Known only from a letter Rose wrote in 1951.
+0 @I17@ INDI
+1 NAME Bridget
+2 GIVN Bridget
+1 SEX F
+1 DEAT Y
+1 FAMS @F6@
+0 @F1@ FAM
+1 HUSB @I3@
+1 WIFE @I4@
+1 CHIL @I1@
+1 CHIL @I2@
+1 MARR
+2 DATE 15 JUN 2002
+2 PLAC Hartford, Connecticut
+2 NOTE How sure: family story.
+0 @F2@ FAM
+1 HUSB @I6@
+1 WIFE @I7@
+1 CHIL @I3@
+1 CHIL @I5@
+1 MARR
+2 DATE 10 JUN 1972
+2 PLAC Providence, Rhode Island
+2 NOTE How sure: family story.
+0 @F3@ FAM
+1 HUSB @I10@
+1 WIFE @I11@
+1 CHIL @I6@
+1 CHIL @I8@
+1 CHIL @I9@
+1 MARR
+2 DATE 14 SEP 1946
+2 PLAC Boston, Massachusetts
+2 NOTE How sure: proven.
+2 SOUR @S4@
+3 QUAY 3
+0 @F4@ FAM
+1 HUSB @I12@
+1 WIFE @I13@
+1 CHIL @I10@
+1 MARR
+2 DATE 21 JUN 1919
+2 PLAC Boston, Massachusetts
+2 NOTE How sure: proven.
+2 SOUR @S12@
+3 QUAY 3
+0 @F5@ FAM
+1 HUSB @I14@
+1 WIFE @I15@
+1 CHIL @I11@
+1 MARR
+2 DATE 7 OCT 1922
+2 PLAC Portland, Maine
+2 NOTE How sure: likely. The day is from the family Bible. The 1930 census gives the age each was first married, and the year fits.
+2 SOUR @S2@
+3 QUAY 3
+0 @F6@ FAM
+1 HUSB @I16@
+1 WIFE @I17@
+1 CHIL @I15@
+1 NOTE Named together in Rose's letter.
+1 SOUR @S13@
+2 QUAY 1
+0 @S1@ SOUR
+1 TITL 1930 census page, Dorchester, Boston (made-up example)
+1 PUBL Example archive
+1 TEXT William Bennett, head, 40, born Ireland, motorman; Eleanor, wife, 35; Arthur, son, 9
+1 NOTE Kind: record. Read on 2026-12-30.
+0 @S2@ SOUR
+1 TITL 1930 census page, Portland, Maine (made-up example)
+1 PUBL Example archive
+1 TEXT Harold Hale, head, 34; Rose, wife, 30, born Ireland; Margaret, daughter, 5
+1 NOTE Kind: record. Read on 2026-12-30.
+0 @S3@ SOUR
+1 TITL Passenger list, port of Boston, May 1911 (made-up example)
+1 PUBL Example archive
+1 TEXT William Bennett, 21, labourer, last residence Cork
+1 NOTE Kind: record. Read on 2026-12-30.
+0 @S4@ SOUR
+1 TITL Marriage and death certificates of Arthur Bennett (made-up example)
+1 PUBL Family papers
+1 NOTE Kind: record. Read on 2026-12-30.
+0 @S5@ SOUR
+1 TITL Birth certificate of Robert Bennett (made-up example)
+1 PUBL Family papers
+1 NOTE Kind: record. Read on 2026-12-30.
+0 @S6@ SOUR
+1 TITL Death certificate of Robert Bennett (made-up example)
+1 PUBL Family papers
+1 NOTE Kind: record. Read on 2026-12-30.
+0 @S7@ SOUR
+1 TITL Cemetery register, Boston (made-up example)
+1 PUBL Example archive
+1 NOTE Kind: record. Read on 2026-12-30.
+0 @S8@ SOUR
+1 TITL Hale family stones, photographed in Portland (made-up example)
+1 PUBL Family photographs
+1 NOTE Kind: record. Read on 2026-12-30.
+0 @S9@ SOUR
+1 TITL Photocopy of a Navy discharge paper (made-up example)
+1 PUBL Family papers
+1 NOTE Kind: index. Read on 2026-12-30.
+0 @S10@ SOUR
+1 TITL Birth certificates of Michael and Jennifer Bennett (made-up example)
+1 PUBL Family papers
+1 NOTE Kind: record. Read on 2026-12-30.
+0 @S11@ SOUR
+1 TITL Birth and death certificates of Margaret Hale (made-up example)
+1 PUBL Family papers
+1 NOTE Kind: record. Read on 2026-12-30.
+0 @S12@ SOUR
+1 TITL Church marriage register, Dorchester, 1919 (made-up example)
+1 PUBL Example archive
+1 TEXT William Bennett, 29, to Eleanor Shaw, 24
+1 NOTE Kind: record. Read on 2026-12-30.
+0 @S13@ SOUR
+1 TITL Letter from Rose Hale, 1951 (made-up example)
+1 PUBL Family papers
+1 NOTE Kind: family.
+0 TRLR

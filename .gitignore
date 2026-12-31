@@ -1,0 +1,9 @@
+.DS_Store
+__pycache__/
+*.pyc
+/dist/
+# Your own family belongs on your own computer, not in this repository.
+/family.json
+/family-tree*.html
+/family-tree*.ged
+/photos/
