@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.1.0 (2026-12-31)
+## 1.1.0 (31 December 2026)
 
 - A second skill, **chinese-family-tree** (中文族譜與尋根), written in Traditional Chinese. It answers in Simplified, Traditional or English, whichever the person writes, and uses the same family file, page and GEDCOM as the first skill.
 - Guides for families who moved from the mainland to Taiwan around 1949: household records since 1946, Academia Historica, the National Archives, the Academia Sinica economic files, gazettes, obituaries, graves, home-town associations and Hong Kong.
