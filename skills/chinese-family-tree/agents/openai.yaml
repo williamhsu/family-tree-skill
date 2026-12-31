@@ -1,0 +1,7 @@
+interface:
+  display_name: "中文族譜 Chinese Family Tree"
+  short_description: "Trace a Chinese family: 族譜, 籍貫, 1949 to Taiwan"
+  brand_color: "#1D6B57"
+  default_prompt: "幫我整理家譜，從我知道的開始。"
+policy:
+  allow_implicit_invocation: true

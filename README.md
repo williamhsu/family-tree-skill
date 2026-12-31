@@ -87,6 +87,25 @@ npx skills add williamhsu/family-tree-skill
 
 In a later chat, attach `family-tree.html` and say: **continue my family tree.**
 
+## 中文版 / Chinese families
+
+The plugin has a second skill, **chinese-family-tree** (中文族譜與尋根), written in Traditional Chinese. It answers in Simplified Chinese, Traditional Chinese or English, whichever you write in, and makes the same private page and GEDCOM file. It goes further than the main skill on:
+
+- 籍貫, generation poems (字輩) and hall names (堂號), and how a home county leads to the right clan book.
+- Families who came to Taiwan around 1949 (外省家庭): household records since 1946, Academia Historica, the National Archives, Academia Sinica's economic files, gazettes, obituaries, graves and home-town associations.
+- Mainland records: clan-book catalogues, FamilySearch clan books, local gazetteers (地方志), archives and old newspapers.
+- How far to trust a clan book, and letters (drafts only) to archives, libraries and clan associations.
+
+**Install:** the plugin installs both skills. To upload to the Claude app, use `chinese-family-tree.zip` from the [latest release](https://github.com/williamhsu/family-tree-skill/releases/latest), the same way as above. It holds its own copy of the scripts, so it works on its own. If you copy skill folders by hand (Codex without plugins, other agents), copy `skills/family-tree` and `skills/chinese-family-tree` side by side: the Chinese skill uses the other one's scripts and guides.
+
+**三句可以說的話：**
+
+> 我爺爺 1949 年從浙江來台灣，訃聞上寫籍貫是寧波鄞縣。請幫我開始整理家譜。
+
+> 这是我曾祖父那一支的族谱照片，请帮我看看这本族谱可信到第几代。
+
+> 我想寫信給老家的縣檔案館，問一本族譜的影本。請幫我擬一封信。
+
 ## What makes it different
 
 - **It cannot call something proven without a record.** The script that makes your files stops if a "proven" link has no record that somebody read.
@@ -123,7 +142,7 @@ The scripts need only Python 3.8 or later:
 
 ```text
 python3 -m unittest discover -s tests     run the tests
-python3 tools/build_zip.py                make dist/family-tree.zip
+python3 tools/build_zip.py                make dist/family-tree.zip and dist/chinese-family-tree.zip
 ```
 
 [Changes](CHANGELOG.md) · [MIT licence](LICENSE)

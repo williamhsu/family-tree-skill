@@ -1,11 +1,11 @@
 {
   "name": "family-tree-skill",
   "displayName": "Family Tree Skill",
-  "version": "1.0.0",
-  "description": "Build a family tree with Claude, Codex or ChatGPT, starting from what you already know. Every fact is marked proven, likely or family story, and the tree is saved as a private offline page and a GEDCOM file.",
+  "version": "1.1.0",
+  "description": "Build a family tree with Claude, Codex or ChatGPT, starting from what you already know. Every fact is marked proven, likely or family story, and the tree is saved as a private offline page and a GEDCOM file. Includes a Chinese-language skill for clan genealogies (族譜) and families who came to Taiwan around 1949.",
   "author": { "name": "Family Trees", "url": "https://familytreesapp.com" },
   "homepage": "https://github.com/williamhsu/family-tree-skill",
   "repository": "https://github.com/williamhsu/family-tree-skill",
   "license": "MIT",
-  "keywords": ["family tree", "genealogy", "family history", "ancestors", "gedcom", "chinese genealogy", "jokbo"]
+  "keywords": ["family tree", "genealogy", "family history", "ancestors", "gedcom", "chinese genealogy", "jokbo", "族譜", "家譜", "尋根", "taiwan genealogy"]
 }

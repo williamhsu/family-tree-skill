@@ -6,7 +6,7 @@
     {
       "name": "family-tree-skill",
       "source": "./",
-      "description": "Build a family tree from what you already know, with every fact marked proven, likely or family story.",
+      "description": "Build a family tree from what you already know, with every fact marked proven, likely or family story. Two skills: family-tree, and chinese-family-tree (中文族譜) for Chinese and Taiwanese families.",
       "category": "productivity",
       "license": "MIT"
     }

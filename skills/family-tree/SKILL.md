@@ -3,7 +3,7 @@ name: family-tree
 description: Builds a family tree and researches family history with someone, starting from what they already know, and saves it as a private offline page plus a GEDCOM file. Use when a person wants to make or grow a family tree, trace ancestors or where their family came from, find or read old records (census, parish register, passenger list, gravestone, letter, old handwriting), check whether an online tree is right, open or fix a .ged file, or carry on from an earlier family-tree.html. Also for Chinese, Taiwanese, Korean and Japanese family records such as 族譜, 家譜, 戶籍, 족보, 戸籍. Not for DNA results.
 license: MIT
 metadata:
-  version: "1.0.0"
+  version: "1.1.0"
 ---
 
 # Family Tree

@@ -6,6 +6,8 @@ Checked 30 December 2026. If a page differs from this note, believe the page and
 
 How to read what they find (clan books, household registers, old calendars, spellings of surnames) is in `reading-east-asian-records.md`.
 
+For a Chinese family, and above all one that moved from the mainland to Taiwan or Hong Kong around 1949, the `chinese-family-tree` skill from the same plugin goes further, if it is installed. It writes in Chinese and uses the same files.
+
 Contents: [Five things to collect first](#five-things-to-collect-first) · [Chinese clan genealogies](#chinese-clan-genealogies) · [Chinese families abroad](#chinese-families-abroad) · [Taiwan](#taiwan) · [Korea](#korea) · [Japan](#japan) · [Vietnam](#vietnam) · [Philippines](#philippines) · [India and Pakistan](#india-and-pakistan) · [Indonesia](#indonesia)
 
 ## Five things to collect first

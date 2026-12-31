@@ -22,7 +22,7 @@ import ft_gedcom  # noqa: E402
 import ft_model  # noqa: E402
 import ft_page  # noqa: E402
 
-VERSION = "1.0.0"
+VERSION = "1.1.0"
 
 
 def _save(path, data):
